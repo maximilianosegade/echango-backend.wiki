@@ -16,16 +16,16 @@
 
 # Productos
 
-<code>
+```mongodb
 {
 	ean: "",
 	descripcion: "",	
 }
-</code>
+```
 
 # Precio
 
-<code>
+```mongodb
 {
 	importe: 15.45,
 	fecha: 29/04/2016,
@@ -36,14 +36,14 @@
 		lat: ""
 	}
 }
-</code>
+```
 
 # Compra de usuario
 
-<code>
+```mongodb
 {
 	precio: ObjectId(),
 	timestamp: 45646123121322,
 	usuario: ObjectId()
 }
-</code>
+```
