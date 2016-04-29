@@ -38,6 +38,8 @@
 }
 ```
 
+Indice por **fecha**, **long**, **lat**, **producto**
+
 # Compra de usuario
 
 ```mongodb
