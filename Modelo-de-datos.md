@@ -1,6 +1,6 @@
 # Supermercados
 
-<code type="json">
+```json
 {
 	empresa: "COTO",
 	cuit: "",
@@ -12,7 +12,7 @@
 		lat: ""
 	}
 }
-</code>
+```json
 
 # Productos
 
