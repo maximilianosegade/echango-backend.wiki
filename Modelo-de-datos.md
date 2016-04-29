@@ -12,7 +12,7 @@
 		lat: ""
 	}
 }
-```mongodb
+```
 
 # Productos
 
