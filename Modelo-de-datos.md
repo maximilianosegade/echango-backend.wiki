@@ -1,6 +1,6 @@
 # Supermercados
 
-<code>
+<code type="json">
 {
 	empresa: "COTO",
 	cuit: "",
@@ -23,7 +23,7 @@
 }
 </code>
 
-# Precio:
+# Precio
 
 <code>
 {
@@ -38,7 +38,7 @@
 }
 </code>
 
-# Compra de usuario:
+# Compra de usuario
 
 <code>
 {
