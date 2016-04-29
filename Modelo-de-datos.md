@@ -1,6 +1,6 @@
 # Supermercados
 
-```json
+```mongodb
 {
 	empresa: "COTO",
 	cuit: "",
@@ -12,7 +12,7 @@
 		lat: ""
 	}
 }
-```json
+```mongodb
 
 # Productos
 
