@@ -1,5 +1,5 @@
-Supermercados:
---------------
+# Supermercados
+
 <code>
 {
 	empresa: "COTO",
@@ -13,15 +13,19 @@ Supermercados:
 	}
 }
 </code>
-Productos:
-----------
+
+# Productos
+
+<code>
 {
 	ean: "",
 	descripcion: "",	
 }
+</code>
 
-Precio:
--------
+# Precio:
+
+<code>
 {
 	importe: 15.45,
 	fecha: 29/04/2016,
@@ -32,11 +36,14 @@ Precio:
 		lat: ""
 	}
 }
+</code>
 
-Compra de usuario:
---------------------
+# Compra de usuario:
+
+<code>
 {
 	precio: ObjectId(),
 	timestamp: 45646123121322,
 	usuario: ObjectId()
 }
+</code>
