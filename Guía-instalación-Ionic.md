@@ -1,5 +1,7 @@
 Guía instalación Windows
 
+(Bajando todo desde 0 y aprendiendo a hacerlo en el camino me llevó 1 hora hasta el punto de probar esa app genérica de ejemplo)
+
 Paso 0
 
 Consola piola (por si no gusta la default, powercmd me pinchó por todos lados)
