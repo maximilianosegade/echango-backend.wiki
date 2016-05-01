@@ -2,7 +2,9 @@
 
 ```mongodb
 {
-	empresa: "COTO",
+	sucursal: "",
+        tipo: "Hipermercado",
+        empresa: "Carrefour",
 	cuit: "",
 	direccion:{
 		calle: "Hipolito Irigoyen 4533",
