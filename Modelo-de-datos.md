@@ -30,6 +30,7 @@
 ```mongodb
 {
 	importe: 15.45,
+	ean: 7794000598522,
 	fecha: 29/04/2016,
 	supermercado: ObjectId(),
 	producto: ObjectId(),
@@ -44,4 +45,4 @@
 }
 ```
 
-Indice por **fecha**, **long**, **lat**, **producto**
+Indice por **fecha**, **long**, **lat**, **ean**
