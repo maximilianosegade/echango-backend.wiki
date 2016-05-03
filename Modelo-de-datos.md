@@ -33,10 +33,10 @@
 	fecha: 29/04/2016,
 	supermercado: ObjectId(),
 	producto: ObjectId(),
-	registros: {
+	registros: [{
 		timestamp: 24564564654,  
 		usuario: ObjectId()  
-        },
+        }],
 	geolocalizacion: {
 		long: "",
 		lat: ""
