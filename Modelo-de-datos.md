@@ -33,6 +33,10 @@
 	fecha: 29/04/2016,
 	supermercado: ObjectId(),
 	producto: ObjectId(),
+        registros: {
+		timestamp: 24564564654,  
+		usuario: ObjectId()  
+        }
 	geolocalizacion: {
 		long: "",
 		lat: ""
@@ -41,13 +45,3 @@
 ```
 
 Indice por **fecha**, **long**, **lat**, **producto**
-
-# Compra de usuario
-
-```mongodb
-{
-	precio: ObjectId(),
-	timestamp: 45646123121322,
-	usuario: ObjectId()
-}
-```
