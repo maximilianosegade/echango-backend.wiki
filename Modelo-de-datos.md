@@ -31,6 +31,7 @@
 {
 	importe: 15.45,
 	ean: 7794000598522,
+	descripcion: Sopa Knorr Quick
 	fecha: 29/04/2016,
 	supermercado: ObjectId(),
 	producto: ObjectId(),
