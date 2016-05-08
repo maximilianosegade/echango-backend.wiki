@@ -2,21 +2,21 @@
 
 ```mongodb
 {
-	tipo: "Hipermercado",
-	empresa: "COTO",
-        telefono: "4248-3271",
-	direccion:{
-		calle: "Av. Hipólito Yrigoyen 6174", 
-                localidad: "Remedios de Escalada",
-                provincia: "Buenos Aires"
-	},
-	ubicacion: {
-                "type": "Point",
-                "coordinates": [
-                         -2.5469,  
-                         48.5917 
-                ]
-        }
+   tipo: "Hipermercado",
+   empresa: "COTO",
+   telefono: "4248-3271",
+   direccion:{
+      calle: "Av. Hipólito Yrigoyen 6174", 
+      localidad: "Remedios de Escalada",
+      provincia: "Buenos Aires"
+   },
+   ubicacion: {
+      "type": "Point",
+      "coordinates": [
+         -2.5469,  
+         48.5917 
+      ]
+   }
 }
 ```
 
