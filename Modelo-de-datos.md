@@ -2,17 +2,21 @@
 
 ```mongodb
 {
-	sucursal: "",
 	tipo: "Hipermercado",
-	empresa: "Carrefour",
-	cuit: "",
+	empresa: "COTO",
+        telefono: "4248-3271",
 	direccion:{
-		calle: "Hipolito Irigoyen 4533",
+		calle: "Av. Hipólito Yrigoyen 6174", 
+                localidad: "Remedios de Escalada",
+                provincia: "Buenos Aires"
 	},
-	geolocalizacion: {
-		long: "",
-		lat: ""
-	}
+	ubicacion: {
+                "type": "Point",
+                "coordinates": [
+                         -2.5469,  
+                         48.5917 
+                ]
+        }
 }
 ```
 
