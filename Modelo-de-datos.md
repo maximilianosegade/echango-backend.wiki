@@ -11,10 +11,10 @@
       provincia: "Buenos Aires"
    },
    ubicacion: {
-      "type": "Point",
-      "coordinates": [
-         -2.5469,  
-         48.5917 
+      type: "Point",
+      coordinates: [
+         -58.395639,
+         -34.726888
       ]
    }
 }
