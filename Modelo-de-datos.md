@@ -21,7 +21,8 @@
 ```mongodb
 {
 	ean: "",
-	descripcion: "",	
+	descripcion: "",
+	categorias: []
 }
 ```
 
