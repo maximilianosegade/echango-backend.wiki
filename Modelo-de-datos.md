@@ -2,16 +2,16 @@
 
 ```mongodb
 {
-   tipo: "Hipermercado",
-   empresa: "COTO",
-   telefono: "4248-3271",
+   tipo: 'Hipermercado',
+   empresa: 'COTO',
+   telefono: '4248-3271',
    direccion:{
-      calle: "Av. Hipólito Yrigoyen 6174", 
-      localidad: "Remedios de Escalada",
-      provincia: "Buenos Aires"
+      calle: 'Av. Hipólito Yrigoyen 6174', 
+      localidad: 'Remedios de Escalada',
+      provincia: 'Buenos Aires'
    },
    ubicacion: {
-      type: "Point",
+      type: 'Point',
       coordinates: [
          -58.395639,
          -34.726888
@@ -24,8 +24,8 @@
 
 ```mongodb
 {
-	ean: "",
-	descripcion: "",
+	ean: '',
+	descripcion: '',
 	categorias: []
 }
 ```
@@ -35,17 +35,17 @@
 ```mongodb
 {
 	importe: 15.45,
-	ean: 7794000598522,
-	descripcion: Sopa Knorr Quick
-	fecha: 29/04/2016,
+	ean: '7794000598522',
+	descripcion: 'Sopa Knorr Quick'
+	fecha: '29/04/2016',
 	supermercado: ObjectId(),
 	registros: [ {
 		timestamp: 24564564654,  
 		usuario: ObjectId()  
         } ],
 	geolocalizacion: {
-		long: "",
-		lat: ""
+		long: '',
+		lat: ''
 	}
 }
 ```
