@@ -38,7 +38,7 @@
 	ean: '7794000598522',
 	descripcion: 'Sopa Knorr Quick'
 	fecha: '29/04/2016',
-	supermercado: ObjectId(),
+	comercio: ObjectId(),
 	registros: [ {
 		timestamp: 24564564654,  
 		usuario: ObjectId()  
