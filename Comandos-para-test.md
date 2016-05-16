@@ -1,4 +1,4 @@
-## Agregar un precio
+## Agregar precios
 
 ```json
 [
