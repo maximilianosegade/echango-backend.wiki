@@ -39,6 +39,40 @@ Devuelve la lista de los ID de precio agregados.
 
 # Consultar precios mas bajos para un producto dado
 
-## Ejemplo
+Response JSON
+
+```json
+[
+   {
+      "_id":"57395e207055e206960f49e8",
+      "importe":10.15,
+      "fecha":1463368854000,
+      "producto":{
+         "_id":null,
+         "ean":"4646565",
+         "descripcion":"Sopa",
+         "categorias":[]
+      },
+      "comercio": {    
+         "_id":"5735087857249804c5ad91fc",
+         "nombreEmpresa":null,
+         "tipo":null,
+         "telefono":null,
+         "direccion":null,
+         "geolocalizacion":{
+            "longitud":-58.45454788208008,
+            "latitud":-35.45454788208008 
+         }
+      },
+      "usuario":{
+         "_id":"5735087857249804c5ad91fd",
+         "username":null,
+         "password":null
+      }
+   }
+]
+```
+
+## Ejemplo de ejecucion
 
     http://ec2-52-39-199-128.us-west-2.compute.amazonaws.com:9000/precios/precios_mas_bajos/57395f477055e206960f49ed
