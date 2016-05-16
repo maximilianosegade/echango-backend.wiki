@@ -1,7 +1,26 @@
 ## Agregar un precio
 
 ```json
-    [{"fecha": "2016-05-16T03:20:54.531Z","producto": {"ean":"4646565",   "descripcion":"Sopa"},"importe":"20.15","comercio":{  "_id":"5735087857249804c5ad91fc", "geolocalizacion":{   "longitud":"-58.4545464",   "latitud":"-35.4545464"}},"usuario":{   "_id":"5735087857249804c5ad91fd"}}]
+[
+{
+"fecha":"2016-05-16T03:20:54.531Z",
+"producto":{
+"ean":"4646565",
+"descripcion":"Sopa"
+},
+"importe":"20.15",
+"comercio":{
+"_id":"5735087857249804c5ad91fc",
+"geolocalizacion":{
+"longitud":"-58.4545464",
+"latitud":"-35.4545464"
+}
+},
+"usuario":{
+"_id":"5735087857249804c5ad91fd"
+}
+}
+]
 ```
 
     curl --header "Content-type: application" --request POST --data '[{"fecha": "2016-05-16T03:20:54.531Z", "producto": {"ean": "4646565", "descripcion": "Sopa"}, "importe": "20.15", "comercio": {"_id": "5735087857249804c5ad91fc", "geolocalizacion": {"longitud": "-58.4545464", "latitud": "-35.4545464"}}, "usuario": {"_id": "5735087857249804c5ad91fd"}}]' http://ec2-52-39-199-128.us-west-2.compute.amazonaws.com:9000/precios/alta
