@@ -2,6 +2,6 @@ Welcome to the echango-backend wiki!
 
 [[Modelo de datos]]
 
-[[Comandos para test]]
+[[Interfaces "Precios"]]
 
 [[Guía instalación Ionic]]
