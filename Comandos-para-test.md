@@ -1,0 +1,3 @@
+## Agregar un precio
+
+    curl --header "Content-type: application" --request POST --data '{"fecha": "2016-05-    16T03:20:54.531Z","producto": {"ean":"4646565",   "descripcion":"Sopa"},"importe":"20.15","comercio":{  "_id":"5735087857249804c5ad91fc", "geolocalizacion":{   "longitud":"-58.4545464",   "latitud":"-35.4545464"}},"usuario":{   "_id":"5735087857249804c5ad91fd"}}' http://localhost:9000/precios/alta
