@@ -27,4 +27,4 @@
 
 ## Consultar precios mas bajos para un producto dado
 
-    http://localhost:9000/precios/precios_mas_bajos/57395f477055e206960f49ed
+    http://ec2-52-39-199-128.us-west-2.compute.amazonaws.com:9000/precios/precios_mas_bajos/57395f477055e206960f49ed
