@@ -25,7 +25,7 @@
 ]
 ```
 
-Response JSON
+## Response JSON
 
 Devuelve la lista de los ID de precio agregados.
 
