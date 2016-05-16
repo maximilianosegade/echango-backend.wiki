@@ -48,17 +48,12 @@ Response JSON
       "importe":10.15,
       "fecha":1463368854000,
       "producto":{
-         "_id":null,
          "ean":"4646565",
          "descripcion":"Sopa",
          "categorias":[]
       },
       "comercio": {    
          "_id":"5735087857249804c5ad91fc",
-         "nombreEmpresa":null,
-         "tipo":null,
-         "telefono":null,
-         "direccion":null,
          "geolocalizacion":{
             "longitud":-58.45454788208008,
             "latitud":-35.45454788208008 
@@ -66,8 +61,6 @@ Response JSON
       },
       "usuario":{
          "_id":"5735087857249804c5ad91fd",
-         "username":null,
-         "password":null
       }
    }
 ]
