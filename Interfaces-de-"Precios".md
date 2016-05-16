@@ -30,7 +30,7 @@
 Devuelve la lista de los ID de precio agregados.
 
 ```json
-["5735087857249804c5ad91fc""5735087857249804c5ad91fd"]
+["5735087857249804c5ad91fc","5735087857249804c5ad91fd"]
 ```
 
 ## Ejemplo de ejecución
