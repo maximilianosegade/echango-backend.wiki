@@ -41,7 +41,7 @@ curl --header "Content-type: application/json" --request POST --data '[{"fecha":
 
 # Consultar precios mas bajos para un producto dado
 
-Response JSON
+##Response JSON
 
 ```json
 [
