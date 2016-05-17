@@ -27,7 +27,7 @@
 
 ## Response JSON
 
-Devuelve por cada precio reportado: "<EAN del producto>: <ID del precio ingresado>".
+Devuelve por cada precio reportado: "EAN del producto: ID del precio ingresado".
 
 ```json
 {"4646565dfadsf":"573b749dd3551c14b8a59212","4646568":"573b749dd3551c14b8a59210","4646567":"573b749cd3551c14b8a5920e","4646566":"573b749cd3551c14b8a5920c","4646565":"573b74a1d3551c14b8a59222"}
