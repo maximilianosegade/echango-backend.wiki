@@ -27,10 +27,10 @@
 
 ## Response JSON
 
-Devuelve la lista de los ID de precio agregados.
+Devuelve por cada precio reportado: "<<EAN del producto>>: <<ID del precio ingresado>>".
 
 ```json
-["5735087857249804c5ad91fc","5735087857249804c5ad91fd"]
+{"4646565dfadsf":"573b749dd3551c14b8a59212","4646568":"573b749dd3551c14b8a59210","4646567":"573b749cd3551c14b8a5920e","4646566":"573b749cd3551c14b8a5920c","4646565":"573b74a1d3551c14b8a59222"}
 ```
 
 ## Ejemplo de ejecución
