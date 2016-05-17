@@ -34,18 +34,18 @@
 
 ```mongodb
 {
-        "_id" : ObjectId("57350dbba7a4844543fe44be"),
-        "fecha" : ISODate("2016-05-12T23:11:52.936Z"),
-        "ean" : "573401b762c3640afc481829",
-        "descripcion" : "Sopa Knorr Quick",
-        "importe" : "16.85",
-        "comercios" : ObjectId("5735087857249804c5ad91fc"),
-        "usuario" : ObjectId("5735087857249804c5ad91fe"),
+        "_id" : ObjectId("573b4c52d3551c14b8a59191"),
+        "fecha" : ISODate("2016-05-16T03:20:54.531Z"),
+        "ean" : "4646565",
+        "descripcion" : "Sopa",
+        "importe" : 2015,
+        "comercio" : ObjectId("5735087857249804c5ad91fc"),
+        "usuario" : ObjectId("5735087857249804c5ad91fd"),
         "ubicacion" : {
                 "type" : "Point",
                 "coordinates" : [
-                        "-58.395639",
-                        "-34.726888"
+                        -58.45454788208008,
+                        -35.45454788208008
                 ]
         }
 }
