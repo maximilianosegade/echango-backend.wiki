@@ -55,3 +55,4 @@ Indice por **fecha**, **ean**, **ubicacion**:
 ```
 db.precios.createIndex( { fecha: -1, ean: 1, ubicacion:"2dsphere"  } )
 ```
+Referencia de Indices Geoespaciales: https://docs.mongodb.com/manual/core/2dsphere/
