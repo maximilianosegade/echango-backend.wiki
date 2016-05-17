@@ -67,5 +67,6 @@ Response JSON
 ```
 
 ## Ejemplo de ejecucion
-
-    http://ec2-52-36-82-237.us-west-2.compute.amazonaws.com:9000/precios/precios_mas_bajos/57395f477055e206960f49ed
+```
+    http://ec2-52-36-82-237.us-west-2.compute.amazonaws.com:9000/precios/precios_mas_bajos/573b57a7d3551c14b8a591f1
+```
