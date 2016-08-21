@@ -2,21 +2,30 @@
 
 ```mongodb
 {
-   tipo: 'Hipermercado',
-   empresa: 'COTO',
-   telefono: '4248-3271',
-   direccion:{
-      calle: 'Av. Hipólito Yrigoyen 6174', 
-      localidad: 'Remedios de Escalada',
-      provincia: 'Buenos Aires'
-   },
-   ubicacion: {
-      type: 'Point',
-      coordinates: [
-         -58.395639,
-         -34.726888
-      ]
-   }
+	"_id" : ObjectId("57ba3478fa36d300c07f7387"),
+	"zona" : "CAPITAL FEDERAL",
+	"provincia" : "BUENOS AIRES",
+	"id_interno" : "91",
+	"nombre" : "ABASTO",
+	"direccion" : "Agüero 616",
+	"tipo" : "HIPER",
+	"horario" : [
+		"8:30 a 21:30",
+		"8:30 a 21:30",
+		"8:30 a 21:30",
+		"8:30 a 21:30",
+		"8:30 a 22:00",
+		"8:30 a 22:00",
+		"9:00 a 21:30"
+	],
+	"telefonos" : "4865-7515",
+	"ubicacion" : {
+		"type" : "Point",
+		"coordinates" : [
+			-34.602232,
+			-58.411533
+		]
+	}
 }
 ```
 
